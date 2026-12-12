@@ -6,7 +6,7 @@ Hey there!
 
 Hey there, I'm Jon! 🤗
 
-I'm an enthusiastic machine learning engineer who loves exploring a wide variety of topics, including all things statistics & economics.
+I'm a machine learning engineer who loves exploring a wide variety of topics, including all things statistics & economics.
  
 <p align = "center">
   
